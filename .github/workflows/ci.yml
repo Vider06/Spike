@@ -98,7 +98,7 @@ jobs:
           python-version: "3.12"
 
       - name: Set up Go for actionlint
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5
         with:
           go-version: "1.26.x"
           cache: false
@@ -114,7 +114,7 @@ jobs:
           python scripts/ci/run.py workflow-lint
 
       - name: Audit GitHub Actions with zizmor
-        uses: zizmorcore/zizmor-action@53290badfa369cb0bf7ad16342cb62c2fa47ac7b
+        uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1
         with:
           version: v1.31.1
           advanced-security: false
